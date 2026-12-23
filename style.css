@@ -1,7 +1,9 @@
+@import url('https://github.com/normoxd/normoxd.github.io/blob/main/Product%20Sans%20Regular.ttf');
+
 body {
   background-color: #fff;
   color: #333;
-  font-family: system-ui, sans-serif;
+  font-family: 'Product Sans', system-ui, sans-serif;
   margin: 0;
   padding: 40px 20px;
   line-height: 1.6;
@@ -9,14 +11,14 @@ body {
 
 .layout {
   display: flex;
-  gap: 50px;           /* space between sidebar and posts */
+  gap: 50px;
   max-width: 800px;
-  margin: 40px 0 40px 80px;       /* centers the whole page */
+  margin: 40px 0 40px 80px;
   align-items: flex-start;
 }
 
 .left {
-  width: 250px;        /* slightly narrower like Mayx */
+  width: 250px;
   flex-shrink: 0;
 }
 
@@ -40,7 +42,7 @@ body {
 
 .right {
   flex: 1;
-  min-width: 0;        /* stops text overflow when window shrinks */
+  min-width: 0;
 }
 
 .right h2 {
@@ -82,7 +84,7 @@ hr {
 }
 
 .badges a:last-child {
-  border-right: none; /* removes double border on the last one */
+  border-right: none;
 }
 
 .badges a:hover {
@@ -91,13 +93,13 @@ hr {
 }
 
 .badges span {
-  display: block;       /* puts "Download" on top */
+  display: block;
   color: #666;
   font-weight: normal;
 }
 
 .badges strong {
-  display: block;       /* puts "ZIP File" underneath */
+  display: block;
   font-weight: bold;
   color: #000;
 }
