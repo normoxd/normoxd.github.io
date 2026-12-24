@@ -1,9 +1,7 @@
-@import url('https://github.com/normoxd/normoxd.github.io/blob/main/Product%20Sans%20Regular.ttf');
-
 body {
   background-color: #fff;
   color: #333;
-  font-family: 'Product Sans', system-ui, sans-serif;
+  font-family: 'Poppins', system-ui, sans-serif;
   margin: 0;
   padding: 40px 20px;
   line-height: 1.6;
