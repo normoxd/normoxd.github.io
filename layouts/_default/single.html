@@ -1,5 +1,6 @@
 {{ define "main" }}
-  <p class="meta">{{ .Date.Format "2 January 2006" }}</p>
+  <p class="meta">{{ .Date.Format "2 January 2006"}} - #{{ .Params.id }}</p>
   <h1>{{ .Title }}</h1>
-  {{ .Content }}
+  <hr>
+  <p class="content">{{ .Content }}</p>
 {{ end }}
