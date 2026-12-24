@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ .Title }} | Normo的博客</title>
+  <title>{{ .Title }}</title>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <div class="layout">
     <div class="left">
       <h1><a href="/">Normo的博客</a></h1>
-      <img src="/avatar.png">
+      <img src="/avatar.png" alt="meowl">
       <p>Normo's Home Page</p>
       <a href="https://github.com/normoxd">GitHub</a>
-          <div class="badges">
+          <div class="buttons">
       <a href="https://github.com/normoxd/normoxd.github.io/zipball/master">
         <span>Download</span>
         <strong>ZIP File</strong>
@@ -27,7 +27,14 @@
         <strong>GitHub</strong>
       </a>
     </div>
-      <!-- badges etc. -->
+    <div class="badges">
+       <a href="https://mozilla.org/firefox"><img src="https://split.pet/_astro/firefox.DtcoFn8K.png" alt="Firefox: Safer, Faster, Better" title="Firefox: Safer, Faster, Better"></a>
+       <a href="#"><img src="https://cyber.dabamos.de/88x31/clickhere_blue.gif" title="no you cant lmao"></a>
+       <img src="https://88x31.nl/gifs/bluepantsu.gif" title="🤤">
+    </div>
+    <footer style="max-width: 800px; margin: 20px 0 0 0; color: #777; font-size: 0.70rem;">
+      Made with ♥ by Normo · 2026
+    </footer>
     </div>
     <div class="right">
       {{ block "main" . }}{{ end }}
