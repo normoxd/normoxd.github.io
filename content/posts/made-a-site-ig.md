@@ -1,0 +1,14 @@
+---
+title: "made a site ig"
+date: 2026-12-23
+summary: "text text text"
+---
+this site is pretty much inspired by mabbs.github.io
+
+i tried to make it jekyll like he did but im too dumb for that so i went with just pure html and css
+
+will try learning how to use jekyll sometime later
+
+guess thats it
+
+have a great day, peace

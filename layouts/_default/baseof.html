@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ .Title }} | Normo的博客</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="layout">
+    <div class="left">
+      <h1><a href="/">Normo的博客</a></h1>
+      <img src="/avatar.png">
+      <p>Normo's Home Page</p>
+      <a href="https://github.com/normoxd">GitHub</a>
+          <div class="badges">
+      <a href="https://github.com/normoxd/normoxd.github.io/zipball/master">
+        <span>Download</span>
+        <strong>ZIP File</strong>
+      </a>
+      <a href="https://github.com/normoxd/normoxd.github.io/tarball/master">
+        <span>Download</span>
+        <strong>TAR Ball</strong>
+      </a>
+      <a href="https://github.com/normoxd/normoxd.github.io">
+        <span>View On</span>
+        <strong>GitHub</strong>
+      </a>
+    </div>
+      <!-- badges etc. -->
+    </div>
+    <div class="right">
+      {{ block "main" . }}{{ end }}
+    </div>
+  </div>
+</body>
+</html>
