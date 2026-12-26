@@ -1,6 +1,6 @@
 baseURL = 'https://normoxd.github.io'
 locale = 'en-us'
-title = 'Normo的博客'
+title = "normo's bs site"
 
 [markup]
   [markup.goldmark]
