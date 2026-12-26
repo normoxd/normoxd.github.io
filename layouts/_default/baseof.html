@@ -5,12 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ .Title }}</title>
   <link rel="stylesheet" href="/style.css">
-  <link rel="icon" type="image/x-icon" href="randomimg.png">
+  <link rel="icon" type="image/x-icon" href="http://localhost:1313/randomimg.png">
+  <script>
+    if (localStorage.getItem('theme') === 'dark') {
+      document.documentElement.classList.add('dark');
+    }
+    function toggleTheme() {
+      document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); }
+  </script>
 </head>
 <body>
   <div class="layout">
     <div class="left">
-      <h1><a href="/">homepage</a></h1>
+      <h1><a href="/">homepage</a>
+      <button id="theme-btn" onclick="toggleTheme()" title="dark mode">◐</button></h1>
       <img src="/avatar.png" alt="meowl">
       <p>lorem ipsum is gay</p>
       <a href="/links">Links ➜</a>
@@ -29,7 +38,7 @@
       </a>
     </div>
     <div class="badges">
-       <a href="https://mozilla.org/firefox"><img src="firefox.png" alt="Firefox: Safer, Faster, Better" title="Firefox: Safer, Faster, Better"></a>
+       <a href="https://mozilla.org/firefox"><img src="https://normoxd.github.io/firefox.png" alt="Firefox: Safer, Faster, Better" title="Firefox: Safer, Faster, Better"></a>
        <a href="#"><img src="https://cyber.dabamos.de/88x31/clickhere_blue.gif" title="no you cant lmao"></a>
        <a href="https://fedoraproject.org"><img src="https://88x31.kate.pet/poweredbyfedora.gif"></a>
     </div>
