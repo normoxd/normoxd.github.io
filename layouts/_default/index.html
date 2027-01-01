@@ -3,7 +3,7 @@
   {{ range .Site.RegularPages }}
     <article>
       <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-      <p>{{ .Date.Format "2 January 2006" }}</p>
+      <small>{{ .Date.Format "2 January 2006" }}</small>
       <p>{{ .Params.summary }}</p>
       <hr>
     </article>
