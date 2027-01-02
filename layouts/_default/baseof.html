@@ -21,26 +21,12 @@
       <h1><a href="/">homepage</a>
       <button id="theme-btn" onclick="toggleTheme()">◐</button></h1>
       <img src="/avatar.png" alt="meowl">
-      <p>lorem ipsum is gay</p>
-      <a href="/links">Links ➜</a>
-          <div class="toolbarthingy">
-      <a href="https://github.com/normoxd/normoxd.github.io/zipball/master">
-        <span>Download</span>
-        <strong>ZIP File</strong>
-      </a>
-      <a href="https://github.com/normoxd/normoxd.giithub.io/tarball/master">
-        <span>Download</span>
-        <strong>TAR Ball</strong>
-      </a>
-      <a href="https://github.com/normoxd/normoxd.github.io">
-        <span>View On</span>
-        <strong>GitHub</strong>
-      </a>
-    </div>
+      <p id="random-quote"></p>
     <div class="bttns">
        <a href="https://mozilla.org/firefox"><img src="https://normoxd.github.io/bttns/firefox.png" alt="Firefox: Safer, Faster, Better" title="Firefox: Safer, Faster, Better"></a>
        <img src="https://normoxd.github.io/bttns/construction-badge.gif">
        <img src="https://normoxd.github.io/bttns/defcon1.gif">
+       <a href="https://fedoraproject.org/"><img src="https://normoxd.github.io/bttns/poweredbyfedora.gif"></a>
     </div>
     <footer style="max-width: 800px; margin: 15px 0 0 0; color: #777; font-size: 0.70rem;">
       Made with ♥ by Normo - MMXXVII<br>
@@ -51,13 +37,39 @@
     <div class="right">
       {{ block "main" . }}{{ end }}
     </div>
+    <h1 id=nl><script src="https://webneko.net/n20171213.js"></script><a
+    href="https://webneko.net">Neko</a></h1>
   </div>
   <script>
-    NekoType = "white";
-    startNekoX = "box.width() * 0";
+    NekoType = "dave";
+    startNekoX = "box.width() -36";
     startNekoY = "box.height() - 32";
+    const quotes = [
+        "happy new year~!",
+        "i <3 my compotar",
+        "lorem ipsum is gay",
+        "no js except the js i felt like adding",
+        "welcome to my corner of the old web",
+        "meowl is watching...",
+        "press ctrl+w for the best view",
+        "eat, goon, sleep repeat",
+        "idk how to write blogs",
+        "bored ><" ];
+
+      const el = document.getElementById('random-quote');
+      if (el) {
+        const last = localStorage.getItem('last-quote');
+        let pool = quotes;
+
+        if (last !== null) {
+          pool = quotes.filter(q => q !== last);
+        }
+
+        const next = pool[Math.floor(Math.random() * pool.length)];
+        el.textContent = next;
+        localStorage.setItem('last-quote', next);
+      }
   </script>
-  <h1 id=nl><script src="https://webneko.net/n20171213.js"></script><a
-  href="https://webneko.net">Neko</a></h1>
+
 </body>
 </html>

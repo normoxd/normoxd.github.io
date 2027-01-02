@@ -61,6 +61,7 @@ body {
 }
 
 .left h1 {
+  font-family: monospace;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -164,12 +165,12 @@ a:hover {
 
 .right h1 {
   margin-top: 0;
-  margin-bottom: 16px;
+  font-family: 'JetBrains Mono', Monospace;
 }
 
 .right h2 {
-  margin-top: 0;
-  font-size: 1.4rem;
+  margin-top: 8px;
+  font-family: 'JetBrains Mono', monospace;
 }
 
 .right p {
@@ -185,7 +186,7 @@ hr {
 }
 
 .right p.meta {
-  font-size: 0.75rem;
+  font-size: 0.69rem;
   color: var(--muted);
 
 }
@@ -230,6 +231,23 @@ hr {
 .link-bttns a:last-child,
 .link-bttns button:last-child {
   margin-bottom: 0;
+}
+
+.posts {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  font-family: "Jetbrains Mono", monospace !important;
+}
+
+.posts h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.post-date {
+  color: var(--muted);
+  margin-right: 10px;
 }
 
 @media (max-width: 650px) {
