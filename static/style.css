@@ -183,6 +183,10 @@ hr {
   border: 0;
   border-top: 1px solid var(--line);
   margin: 20px 0;
+  width: 100%;
+  min-width: 100%;
+  display: block;
+  box-sizing: border-box;
 }
 
 .right p.meta {
@@ -254,8 +258,24 @@ hr {
   .layout {
     margin: 0;
     flex-direction: column;
-    gap: 20px;
+    gap: 50px;
+    max-width: 100%;
   }
-  .left {width: 100%;}
-  .link-bttns: {max-width: 90%;}
+  .left {
+    width: 100%;
+    min-height: auto;
+  }
+  .right {
+    flex: 1 1 100%;
+    width: 100%;
+    min-width: 0;
+  }
+  .link-bttns a {
+    max-width: 90%;
+    width: auto;
+  }
+  .post-date {
+    width: auto;
+    min-width: 90px;
+  }
 }
